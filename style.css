@@ -1,0 +1,10 @@
+img {
+    width: 200px
+}
+body {
+    text-align: right;
+    font-family: 'Arial';
+    background-color: black;
+    color: white;
+    margin: 100px;
+}
